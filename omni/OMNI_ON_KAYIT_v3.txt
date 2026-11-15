@@ -1,10 +1,13 @@
 OMNI KONTROLÜ – ÖN KAYIT v3
 Proje: Mars L1 Manyetik Kalkan Fikrinin Geometrik Kapsama Sınırları ve Gereksinimlerinin MAVEN Verileriyle İncelenmesi
-(15.11.2026: yalnız proje adı güncellenmiştir; önceki adı "Güneş Rüzgârı Koşullarında Mars L1 Bölgesindeki Yapay
-Manyetik Kalkanın Geometrik Kapsama Potansiyelinin İncelenmesi". Tahminler ve karar kuralları değişmemiştir.)
+(15.11.2026: proje adı güncellenmiş ve v1 ile ilişki aşağıda netleştirilmiştir; önceki adı "Güneş Rüzgârı Koşullarında Mars L1 Bölgesindeki Yapay
+Manyetik Kalkanın Geometrik Kapsama Potansiyelinin İncelenmesi". Tahminler ve eşikler değişmemiştir.)
 Tarih: 22.10.2026 (v1: 19.10.2026). Bu belge OMNI verisi hiç açılmadan yazılmıştır.
 Danışmana e-postayla gönderilecek (zaman damgası), ardından analizler çalıştırılacaktır.
-v1'deki (OMNI_on_kayit.txt) kurallar aynen geçerlidir; v3, v2'den MSWIM2D bölümünü çıkarır ve amaç/sınırları ekler.
+v1'deki (OMNI_on_kayit.txt) A testi eşikleri (v1 madde 2) ve ortalama alma kontrolü (v1 madde 5) aynen geçerlidir.
+v1 madde 4'teki karar ağacının (P çıkarsa K → A yükseltmesi) yerini bu belgenin 6. maddesi alır: OMNI, Mars'taki
+akış yönünü doğrudan doğrulayamadığı için sonuç ne olursa olsun ölçülen yön sonuçları keşifsel (K) kalır.
+v3 ayrıca v2'deki MSWIM2D bölümünü çıkarır ve amaç/sınırları ekler.
 
 1. Soru
 MAVEN'in ölçtüğü akış açısında, proton sıcaklığıyla değişen yaklaşık 1°'lik bir kayma vardır.
