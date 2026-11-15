@@ -1,0 +1,82 @@
+OMNI KONTROLÜ – ÖN KAYIT v4
+Proje: Mars L1 Manyetik Kalkan Fikrinin Geometrik Kapsama Sınırları ve Gereksinimlerinin MAVEN Verileriyle İncelenmesi
+Tarih: 15.11.2026 (v1: 19.10.2026; v3: 22.10.2026, danışmana e-postayla gönderim: 15.11.2026).
+OMNI verisi bu sürüm yazılırken de hiç açılmamıştır; omni_kontrol kodu hiç çalıştırılmamıştır.
+
+v3'e göre değişiklikler (danışman yorumları, 15.11.2026). Tahminler ve sayısal eşikler DEĞİŞMEMİŞTİR.
+ (1) Madde 3: İşaretin veriye bakılarak otomatik çevrilmesi kaldırıldı; işaret OMNI belgesindeki tanımdan alınır.
+     Aberasyonun veride durup durmadığı veriye göre seçilmez; belgeye göre belirlenir ve iki kez uygulanmaz.
+ (2) Madde 5: Wind ve ACE, saatlik kaydın plazma kaynak kodu (sözcük 6) ile ayrılır; kodların anlamı belgeden alınmıştır.
+ (3) Madde 4: Sınıflandırma yalnız nokta tahminleri ve mevcut eşiklerle yapılır; güven aralıkları ayrıca raporlanır.
+ (4) Madde 6: Yorum ifadeleri, kesin ifadelerden kaçınacak biçimde yeniden yazıldı.
+ (5) Kodda düzeltme: B testindeki sıcaklık grupları her veri setinin kendi dağılımından kurulur (v3'teki kural; v3 kodunda
+     gruplar tüm OMNI verisinden kuruluyordu). Aberasyon çıkarılmış veride anlamı olmayan k eğimi kaldırıldı.
+v1'deki A testi eşikleri ve ortalama alma kontrolü (v1 madde 5) aynen geçerlidir. v1 madde 4'teki karar ağacının yerini
+bu belgenin 6. maddesi alır.
+
+1. Soru
+MAVEN'in ölçtüğü akış açısında, proton sıcaklığıyla değişen yaklaşık 1°'lik bir kayma vardır.
+Bu ilişki, farklı ölçüm teknikleri kullanan Dünya yakınındaki (1 AU) ölçümlerde de görülüyor mu?
+
+2. MAVEN'de gözlenen (referans; 2014-11 – 2025-10; not defteri hücre 10b ve 10j; maven_referans.py)
+ A) Kalıntı D = vy − v⊥ hızla artar: eğim +6,09 km/s / 100 km/s; 300–350 km/s'de −5,46, ≥550 km/s'de +10,62 km/s.
+ B) Proton sıcaklığının eşit sayılı üç grubunda ölçülen − kuramsal açı:
+    soğuk −1,15°, orta −0,44°, sıcak +0,92°; sıcak − soğuk = +2,07°.
+
+3. Koordinat sistemi, işaret ve aberasyon (OMNI2 saatlik veri, GSE)
+ İşaret tanımı belgeden alınır: OMNI2 akış boylamı φ, akış −X(GSE) yönünden +Y(GSE) yönüne döndükçe pozitif büyür ve
+ GSE bileşenleri Vx = −V·cosθ·cosφ, Vy = +V·cosθ·sinφ, Vz = +V·sinθ ile hesaplanır
+ (https://omniweb.gsfc.nasa.gov/html/ow_data.html, dipnot 1; https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2.text).
+ Bu tanım veriye bakılarak değiştirilmez.
+ Aberasyon: OMNI belgesine göre girdi plazma verilerindeki hız vektörleri, Dünya'nın yaklaşık 30 km/s'lik yörünge hareketinden
+ kaynaklanan aberasyondan arındırılmıştır (https://omniweb.gsfc.nasa.gov/html/HROdocum.html: "aberration-corrected V values
+ provided in the input plasma data sets"). Bu nedenle OMNI'de kalıntı D = Vy ve açı kayması = arctan(Vy / −Vx) olarak alınır;
+ 29,78 km/s yeniden çıkarılmaz (düzeltme iki kez uygulanmaz).
+ MSO'da (MAVEN) ve GSE'de (OMNI) +Y, gezegenin yörünge hareketinin tersidir; işaretler bu nedenle aynı anlamdadır.
+ Önceden belirlenmiş tutarlılık denetimi: Wind ve ACE için ortalama Vy ayrı ayrı yazdırılır. Herhangi birinde
+ |ortalama Vy| > 15 km/s çıkarsa bu, belgeyle çelişki demektir: analiz durdurulur, hiçbir düzeltme otomatik yapılmaz,
+ durum danışmanla incelenir ve ön kayıttan sapma olarak gerekçesiyle raporlanır.
+
+4. Karar kuralları (her veri seti için aynı; eşikler v3 ile aynı)
+ A testi: P ⇔ eğim ≥ +3 km/s/100 km/s ve D(300–350) < 0 < D(≥550);  I ⇔ |eğim| < 1,5;  aksi P+I.
+ B testi: Sıcaklık grupları her veri setinin KENDİ dağılımından belirlenir (eşit sayılı üç grup).
+   P ⇔ sıcak − soğuk ≥ +1,0° ve sıralama soğuk < orta < sıcak;  I ⇔ |sıcak − soğuk| < 0,5°;  aksi P+I.
+ Sınıflandırma YALNIZ nokta tahminleriyle (tüm verinin ortalamaları ve eğimi) ve yukarıdaki eşiklerle yapılır.
+ Güven aralıkları (27 günlük bloklarla bootstrap, 500 tekrar, tohum 7) sınıflandırmayı DEĞİŞTİRMEZ; sonuçların belirsizliğini
+ göstermek için her sayının yanında ayrıca raporlanır. Güven aralığı bir eşiği içeriyorsa bu durum ayrıca belirtilir.
+ Eşiklerin gerekçesi: +1,0° MAVEN'deki farkın yaklaşık yarısıdır; 0,5° altı etkinin yokluğu sayılır.
+
+5. Veri ve araçların ayrılması (1 AU; saatlik OMNI2, 2014–2025; NASA SPDF)
+ Her saatlik kaydın plazma verisinin kaynağı, kayıttaki "ID for SW plasma spacecraft" alanından (sözcük 6) alınır; her saatlik
+ kayıt tek bir plazma kaynağı taşır. Kod anlamları OMNI belgesinden (ow_data.html, araç kodu tablosu):
+   52 = Wind/SWE tanımlayıcı (definitive) plazma verisi  → Faraday kabı (ANA Wind satırı)
+   51 = Wind/SWE hızlı ön (KP) plazma verisi            → Faraday kabı (ayrı satırda raporlanır; karara girmez)
+   71 = ACE/SWEPAM                                      → elektrostatik analizör (ANA ACE satırı)
+   diğer kodlar (ör. 60 Geotail, 99 veri yok)           → dışarıda bırakılır
+ SWIA (MAVEN) da bir elektrostatik analizördür; iki farklı ölçüm tekniği, araç etkisini ayırmaya yardımcı olur.
+ Not: OMNI'de ACE yoğunluk ve sıcaklıkları Wind değerlerine çapraz normalize edilmiştir; akış hızları ve akış açıları normalize
+ edilmemiştir (ow_data.html). B testinde gruplar her veri setinin kendi sıcaklık sıralamasından kurulduğu için bu normalizasyon
+ grupları etkilemez.
+ Bir araç için 2000'den az geçerli saat varsa o araç için karar verilmez ("yetersiz veri").
+ Ek: saatlik açıların 4 saatlik ortalamalarla karşılaştırılması (v1 madde 5).
+
+6. Yorum kuralı (B testi esas alınır; A testi ayrıca raporlanır)
+ Wind (52)  ACE (71)  →  Yorum
+ P          P         →  İlişki farklı ölçüm tekniklerinde de görülmektedir. Bu, fiziksel bir kökenle uyumludur ancak
+                          fiziksel kökeni kanıtlamaz.
+ I          P         →  Sonuç, ölçüm tekniğiyle (elektrostatik analizör) ilişkili bir açıklamayla uyumlu olabilir;
+                          ancak bunu kanıtlamaz.
+ I          I         →  İlişki 1 AU'da belirlenen eşiklerle saptanmamıştır. Bu, Mars'taki kaymanın nedenini açıklamaz.
+ diğer               →  P+I: sonuç karışıktır; olası açıklamalar birlikte ve kesin ifade kullanılmadan raporlanır.
+ Hangi sonuç çıkarsa çıksın ölçülen yön sonuçları, Mars'ta doğrudan doğrulanmadıkça keşifsel (K) düzeyde kalır.
+ Sonuç ne çıkarsa çıksın rapora yazılır (olumsuz sonuç dahil); ön kayıttan sapma olursa gerekçesiyle belirtilir.
+
+7. Amaç ve sınırlar (danışman notu, 21.10.2026)
+ Amaç: MAVEN'de sıcaklık gruplarına göre değişen ≈1°'lik açı kaymasının farklı ölçüm tekniklerinde de görülüp görülmediğini sınamak.
+ Sınır: OMNI, Dünya yakınındaki (1 AU) ölçümlerdir; Mars yakınındaki (1,5 AU) akış yönünü doğrudan doğrulayan bir referans değildir.
+ Uzaklık, konum ve zaman farkları nedeniyle sonuç kesin bir kanıt değil, kaymanın kaynağına ilişkin sınırlı bir ipucu olarak yorumlanacaktır.
+ Not: MSWIM2D karşılaştırması bu projeden çıkarılmış, sonraki aşamaya bırakılmıştır.
+
+8. Yazılım
+ omni_kontrol_v4.py ve maven_referans.py. omni_kontrol_v4.py yalnız sentetik (yapay) veriyle denenmiştir; gerçek OMNI verisiyle
+ hiç çalıştırılmamıştır. MAVEN referans değerleri (madde 2) maven_referans.py ile not defteriyle aynı tanımlarla hesaplanmıştır.
