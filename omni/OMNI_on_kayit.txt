@@ -1,0 +1,27 @@
+OMNI KONTROL DENEYİ – ÖN KAYIT (analizden önce yazılmıştır)
+Tarih: 19.10.2026. Bu belge OMNI verisi hiç açılmadan, yalnız MAVEN sonuçlarına dayanılarak yazılmıştır.
+Zaman damgası için danışmana e-postayla gönderilecek, ardından analiz çalıştırılacaktır.
+
+1. MAVEN'de gözlenen (Mars, 1,5 AU, 2014–2025):
+   - Kalıntı (vy − v⊥), rüzgâr hızıyla artar: eğim +6,09 km/s / 100 km/s.
+   - Yavaş rüzgârda (150–350 km/s) −5,3 km/s; hızlı rüzgârda (>550 km/s) +10,6 km/s.
+   - Aynı hızda, dağılımı geniş (sıcak) ölçümlerde kalıntı daha büyüktür (+5,9 km/s / derece genişlik).
+
+2. Rakip açıklamalar ve OMNI için öngörüler (1 AU, saatlik, 2014–2025):
+   P (fiziksel: akış etkileşim bölgelerindeki sapma): OMNI'de de kalıntı hızla artar;
+      eğim ≥ +3 km/s / 100 km/s, yavaş rüzgârda (300–350) kalıntı < 0, hızlı rüzgârda (≥550) > 0.
+   I (araç: SWIA'nın açısal çözünürlüğü): OMNI başka araçlarla ölçüldüğü için etki görülmez;
+      |eğim| < 1,5 km/s / 100 km/s.
+   P+I (kısmen): eğim 1,5 ile 3 arasında veya işaret örüntüsü eksik.
+
+3. Kalıntının tanımı: Ortalama Vy ≈ +29,8 km/s ise Dünya'nın yörünge hareketi veride duruyordur
+   ve kalıntı = Vy − 29,78; ortalama Vy ≈ 0 ise kalıntı = Vy. Bu seçim veriye bakılarak otomatik yapılır.
+
+4. Karar ağacı (önceden belirlenmiştir):
+   P  → hıza bağlı sapma modele eklenir; ölçülen yön sonuçları keşifsel (K) düzeyden ampirik (A) düzeye çıkar.
+   I  → ölçülen yön sonuçları araç sınırlı kabul edilir; ana sonuç radyal modeldir; SWIA belgesine dayalı düzeltme önerilir.
+   P+I → iki bileşenli model; iki kaynağın payı ayrı raporlanır.
+
+5. Ortalama almanın etkisi: Saatlik OMNI akış açıları 4 saatlik pencerelerde ortalanacak ve
+   bastırılan dalgalanma (derece) ölçülecektir. Bu değer, raporda σ = 1–3° varsayımıyla verilen
+   duyarlılık aralığının yerine kullanılacaktır (1 AU ile 1,5 AU farkı sınırlılık olarak yazılacaktır).

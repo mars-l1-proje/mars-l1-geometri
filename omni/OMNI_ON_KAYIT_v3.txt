@@ -1,0 +1,55 @@
+OMNI KONTROLÜ – ÖN KAYIT v3
+Proje: Mars L1 Manyetik Kalkan Fikrinin Geometrik Kapsama Sınırları ve Gereksinimlerinin MAVEN Verileriyle İncelenmesi
+(15.11.2026: yalnız proje adı güncellenmiştir; önceki adı "Güneş Rüzgârı Koşullarında Mars L1 Bölgesindeki Yapay
+Manyetik Kalkanın Geometrik Kapsama Potansiyelinin İncelenmesi". Tahminler ve karar kuralları değişmemiştir.)
+Tarih: 22.10.2026 (v1: 19.10.2026). Bu belge OMNI verisi hiç açılmadan yazılmıştır.
+Danışmana e-postayla gönderilecek (zaman damgası), ardından analizler çalıştırılacaktır.
+v1'deki (OMNI_on_kayit.txt) kurallar aynen geçerlidir; v3, v2'den MSWIM2D bölümünü çıkarır ve amaç/sınırları ekler.
+
+1. Soru
+MAVEN'in ölçtüğü akış açısında, proton sıcaklığıyla değişen yaklaşık 1°'lik bir kayma vardır.
+Bu kayma, farklı ölçüm teknikleri kullanan Dünya yakınındaki (1 AU) ölçümlerde de görülüyor mu?
+(P: ölçüm tekniğinden bağımsız, fiziksel bir açıklamayla uyumlu; I: ölçüm aracına özgü bir açıklamayla uyumlu.)
+
+2. MAVEN'de gözlenen (referans; 2014-11 – 2025-10, not defteri hücre 10b ve 10j)
+ A) Kalıntı D = vy − v⊥ hızla artar: eğim +6,09 km/s / 100 km/s; 150–350 km/s'de −5,32, 300–350 km/s'de −5,46, ≥550 km/s'de +10,62 km/s.
+ B) Proton sıcaklığının eşit sayılı üç grubunda ölçülen − kuramsal açı:
+    soğuk −1,15°, orta −0,44°, sıcak +0,92°; sıcak − soğuk = +2,07°.
+
+3. Kalıntı ve açıların tanımı (iki veri setinde aynı)
+ MSO ve GSE'de +Y, gezegenin yörünge hareketinin tersidir. Kalıntı D = vy − (gezegenin dik yörünge hızı).
+ Dünya için 29,78 km/s (NASA Earth Fact Sheet); OMNI'de aberasyon çıkarılmışsa D = vy.
+ OMNI'de ortalama vy ≈ −30 km/s çıkarsa φ açısının işaret kuralı ters demektir; vy işareti çevrilir (otomatik, çıktıda yazılır).
+ Açı kayması = arctan(vy/−vx) − arctan(v_gezegen/−vx).
+
+4. Karar kuralları (her veri seti için aynı)
+ A testi (v1'den aynen): P ⇔ eğim ≥ +3 km/s/100 km/s ve D(300–350) < 0 < D(≥550);  I ⇔ |eğim| < 1,5;  aksi P+I.
+ B testi (yeni): Sıcaklık grupları her veri setinin KENDİ dağılımından belirlenir (eşit sayılı üç grup).
+   P ⇔ sıcak − soğuk ≥ +1,0° ve sıralama soğuk < orta < sıcak;  I ⇔ |sıcak − soğuk| < 0,5°;  aksi P+I.
+   Güven aralığı: 27 günlük bloklarla bootstrap (500 tekrar).
+ Eşiklerin gerekçesi: +1,0° MAVEN'deki farkın yaklaşık yarısıdır; 0,5° altı etkinin yokluğu sayılır.
+
+5. OMNI kontrolü (1 AU; saatlik OMNI2, 2014–2025; NASA SPDF)
+ Bütün veri, Wind (araç kodu 51/52; Faraday kabı) ve ACE (kod 71; elektrostatik analizör) için AYRI AYRI çalıştırılır.
+ SWIA da bir elektrostatik analizördür; iki farklı ölçüm tekniği, araç etkisini ayırmaya yarar.
+ Ek: saatlik açıların 4 saatlik ortalamalarla karşılaştırılması (v1 madde 5).
+
+6. Yorum kuralı (B testi esas alınır; A testi v1 gereği ayrıca raporlanır)
+ OMNI-Wind  OMNI-ACE  →  Yorum
+ P          P         →  Kayma ölçüm tekniğinden bağımsızdır; fiziksel bir açıklamayı destekler.
+ I          P         →  Kayma elektrostatik analizörlere özgü bir etki olabilir.
+ I          I         →  Kayma 1 AU'da görülmez; SWIA'ya özgü bir etki ile 1,5 AU'ya özgü bir fizik mevcut veriyle ayrılamaz.
+ diğer               →  P+I: kısmen; iki olasılık birlikte raporlanır.
+ Hangi sonuç çıkarsa çıksın ölçülen yön sonuçları, Mars'ta doğrudan doğrulanmadıkça keşifsel (K) düzeyde kalır.
+ Sonuç ne çıkarsa çıksın rapora yazılır (olumsuz sonuç dahil); ön kayıttan sapma olursa gerekçesiyle belirtilir.
+
+7. Amaç ve sınırlar (danışman notu, 21.10.2026)
+ Amaç: MAVEN'de sıcaklık gruplarına göre değişen ≈1°'lik açı kaymasının farklı ölçüm tekniklerinde de görülüp görülmediğini sınamak.
+ Sınır: OMNI, Dünya yakınındaki (1 AU) ölçümlerdir; Mars yakınındaki (1,5 AU) akış yönünü doğrudan doğrulayan bir referans değildir.
+ Uzaklık, konum ve zaman farkları nedeniyle sonuç kesin bir kanıt değil, kaymanın kaynağına ilişkin sınırlı bir ipucu olarak yorumlanacaktır.
+ Not: v2'de yer alan MSWIM2D karşılaştırması bu projeden çıkarılmış, sonraki aşamaya bırakılmıştır.
+
+8. Yazılım
+ omni_kontrol_v3.py ve maven_referans.py (bu belgeyle birlikte gönderilir). Sentetik veriyle denenmiştir;
+ MAVEN referans değerleri (madde 2) maven_referans.py ile not defteriyle aynı tanımlarla hesaplanmıştır
+ (sıcaklık grubu değerleri not defteri hücre 10j ile aynıdır).
