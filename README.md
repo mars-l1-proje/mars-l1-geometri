@@ -11,9 +11,11 @@ Başvuru sürümü **v1.0** etiketidir (Releases bölümü). Sonradan yapılan d
 | `Mars_L1_Hesaplar.ipynb` | Bütün hesaplar, otomatik testler, belirsizlik analizleri ve şekiller (bölüm 1–15). Çıktılar dosyanın içindedir. |
 | `Mars_L1_Cekirdek_Hesap.xlsx` | Çekirdek formüllerin not defterinden bağımsız hesap tablosu (raporun Ek E8 bölümü). |
 | `tests/test_model.py` | Not defterinden bağımsız 6 temel test. |
-| `omni/OMNI_ON_KAYIT_v3.txt` | OMNI kontrolünün ön kaydı: tahminler ve karar kuralları, OMNI verisi açılmadan önce yazılmıştır (Ek E9). |
-| `omni/OMNI_on_kayit.txt` | Ön kaydın ilk sürümü (v1); v3'te atıf yapılan kurallar için. |
-| `omni/omni_kontrol_v3.py` | OMNI kontrolünün kodu. Ön kayıt gönderildikten sonra çalıştırılır. |
+| `omni/OMNI_ON_KAYIT_v4.txt` | Sonraki aşamadaki OMNI kontrolünün güncel ön kaydı (v4): tahminler ve karar kuralları, OMNI verisi açılmadan önce yazılmıştır. Danışman yorumlarıyla netleştirilmiştir; tahminler ve sayısal eşikler v3 ile aynıdır (Ek E9). |
+| `omni/OMNI_ON_KAYIT_v3.txt` | Ön kaydın danışmana e-postayla gönderilen sürümü (15.11.2026). |
+| `omni/OMNI_on_kayit.txt` | Ön kaydın ilk sürümü (v1); A testi eşikleri buradan gelir. |
+| `omni/omni_kontrol_v4.py` | OMNI kontrolünün kodu (v4, güncel). OMNI kontrolü projenin sonraki aşamasıdır; kod bu aşamada çalıştırılacaktır. |
+| `omni/omni_kontrol_v3.py` | Kodun önceki sürümü (kullanılmaz; v4'teki düzeltmeler için bkz. ön kayıt v4). |
 | `omni/maven_referans.py` | Ön kayıttaki MAVEN referans değerlerini yeniden hesaplar. |
 | `sekiller/` | Not defterinin ürettiği şekiller ve animasyon. |
 | `requirements.txt` | Gerekli Python paketleri ve test edilen sürümler. |
