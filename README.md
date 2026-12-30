@@ -55,10 +55,9 @@ Tam künyeler proje raporunun Kaynaklar bölümündedir.
 
 **Kullanılan araç:** Claude (Anthropic), Opus 5.5, Ekim–Aralık 2026.
 
-- **Metin:** Raporda bazı paragrafların kısaltılıp yeniden düzenlenmesi, son yazım kontrolü ve Ek Belgeler E7'deki elle hesap adımlarının temize çekilmesi.
-- **Kod:** Kodların ilk taslakları ve son kontrolleri.
+- **Metin:** Rapordaki kelimelerin daha uygun bir şekilde kullanılması, son yazım kontrolü ve Ek Belgeler E7'deki elle hesap adımlarının temize çekilmesi(son kontrolü).
 
-**İnsan müdahalesi:** Projenin kapsamı, aşamalı yaklaşımı ve sonuçların hangi sınırlar içinde yorumlanacağı belirlendikten sonra raporun ilk taslağı öğrenci tarafından yazılmıştır. Çekirdek hesap öğrenci tarafından elle yeniden yapılmıştır.
+**İnsan müdahalesi:** Projenin kapsamı, aşamalı yaklaşımı ve sonuçların hangi sınırlar içinde yorumlanacağı belirlendikten sonra raporun ilk taslağı öğrenci tarafından yazılmıştır ve devamında final taslağına kadar devam etmiştir. Çekirdek hesap öğrenci tarafından elle yeniden hesaplanmıştır.
 
 ## Lisans
 
