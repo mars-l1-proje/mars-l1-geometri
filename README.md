@@ -56,7 +56,7 @@ Rastgele işlemlerde sabit tohum kullanılmıştır. Testler için:
 
 Tam künyeler proje raporunun Kaynaklar bölümündedir.
 
-## Yapay zekâ kullanımı
+## Öğrencinin yaptıkları
 
 **Kullanılan araç:** Claude (Anthropic), Ekim–Aralık 2026.
 
