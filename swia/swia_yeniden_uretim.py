@@ -2,7 +2,7 @@
 
 Yazılma tarihi : 30.12.2026. Bu betik E17'deki tarife göre SONRADAN yazılmıştır. 18.11.2026'da kullanılan
                  swia_yuksek_cozunurluk.py, analiz_swia.py ve analiz_swia_ga.py dosyalarının kendisi değildir.
-                 Claude (Anthropic) tarafından yazılmıştır.
+                
 
 Kullanım
   python3 swia_yeniden_uretim.py maven_upstream.txt
