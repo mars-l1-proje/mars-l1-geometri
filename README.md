@@ -2,7 +2,7 @@
 
 Bu depo, **"Mars L1 Manyetik Kalkan Fikrinin Geometrik Kapsama Sınırları ve Gereksinimlerinin MAVEN Verileriyle İncelenmesi"** başlıklı TÜBİTAK 2204-A projesinin hesap kodlarını, testlerini, OMNI ön kaydını ve şekillerini içerir. Amaç, rapordaki hesapların başkaları tarafından yeniden üretilebilmesidir.
 
-Başvuru sürümü **v1.1** etiketidir (Releases bölümü). v1.0, 15.11.2026 tarihli önceki sürümdür.
+Raporda belirtilen sürüm **v1.0**'dır (15.11.2026). v1.1 (30.12.2026), aşağıda açıklanan OMNI ve SWIA dosyalarını ekler.
 
 ## Ana sonuçlar
 
@@ -26,10 +26,15 @@ Sonuçlar yalnız geometrik kapsama koşuluna aittir. Kalkanın plazma fiziği v
 | `omni/OMNI_ON_KAYIT_v3.txt`, `omni/OMNI_on_kayit.txt` | Ön kaydın önceki sürümleri. |
 | `omni/omni_kontrol_v4.py` | OMNI testinin 18.11.2026'da çalıştırılan kodu. |
 | `omni/omni_kontrol_v3.py` | Kodun önceki sürümü (kullanılmamıştır). |
+| `omni/omni_cikti_2026-12-30.txt` | OMNI testinin ham çıktısı (aynı kodun 30.12.2026'daki çalıştırması). |
 | `omni/maven_referans.py` | Ön kayıttaki MAVEN referans değerlerini hesaplar. |
+| `swia/swia_yeniden_uretim.py` | Yüksek çözünürlüklü SWIA kontrolünün kodu (Ek Belgeler E17). |
+| `swia/swia_yeniden_uretim_cikti_2026-12-30.txt` | Bu kodun ham çıktısı ve E17 ile karşılaştırması. |
 | `sekiller/` | Not defterinin ürettiği şekiller ve animasyon. Dosya adlarındaki numaralar rapordaki şekil numaralarıyla aynı değildir. |
 | `requirements.txt` | Gerekli Python paketleri. |
-| `SHA256SUMS` | Dosyaların ve kullanılan MAVEN veri dosyasının SHA-256 özetleri. |
+| `SHA256SUMS` | `README.md` dışındaki dosyaların ve kullanılan MAVEN veri dosyasının SHA-256 özetleri. |
+
+**Not:** Ek Belgeler'de adı geçen `omni_cikti_2026-11-18.txt`, `swia_yuksek_cozunurluk.py`, `analiz_swia.py` ve `analiz_swia_ga.py` dosyalarının özgün hâlleri depoda yoktur. OMNI kodu değiştirilmeden yeniden çalıştırılmış ve E8'deki değerler aynen elde edilmiştir. SWIA kodu E17'deki tarife göre 30.12.2026'da yeniden yazılmıştır; 523 yörüngeyle E17'ye yakın sonuç verir (radyal modelde +%2,6; E17: +%3,0). 47 dakikalık ortalamanın biçimi E17'ye en yakın sonucu verene göre seçildiğinden bu yakınlık bağımsız bir doğrulama değildir.
 
 ## Çalıştırma (Google Colab)
 
@@ -53,9 +58,10 @@ Tam künyeler proje raporunun Kaynaklar bölümündedir.
 
 ## Yapay zekâ kullanımı
 
-**Kullanılan araç:** Claude (Anthropic), Opus 5.5, Ekim–Aralık 2026.
+**Kullanılan araç:** Claude (Anthropic), Ekim–Aralık 2026.
 
-- **Metin:** Rapordaki kelimelerin daha uygun bir şekilde kullanılması, son yazım kontrolü ve Ek Belgeler E7'deki elle hesap adımlarının temize çekilmesi(son kontrolü).
+- **Kod:** Kodların ilk taslakları ve son kontrolleri. `swia/` klasöründeki kodu Claude yazmış, 30.12.2026'daki OMNI ve SWIA hesaplarını Claude çalıştırmıştır.
+- **Metin:** Bölüm taslakları, düzenleme ve yazım kontrolü.
 
 **İnsan müdahalesi:** Projenin kapsamı, aşamalı yaklaşımı ve sonuçların hangi sınırlar içinde yorumlanacağı belirlendikten sonra raporun ilk taslağı öğrenci tarafından yazılmıştır ve devamında final taslağına kadar devam etmiştir. Çekirdek hesap öğrenci tarafından elle yeniden hesaplanmıştır.
 
