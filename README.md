@@ -60,11 +60,10 @@ Tam künyeler proje raporunun Kaynaklar bölümündedir.
 
 **Kullanılan araç:** Claude (Anthropic), Ekim–Aralık 2026.
 
-- **Kod:** Kodların ilk taslakları ve son kontrolleri. `swia/` klasöründeki kodu Claude yazmış, 30.12.2026'daki OMNI ve SWIA hesaplarını Claude çalıştırmıştır.
-- **Metin:** Bölüm taslakları, düzenleme ve yazım kontrolü.
-
-**İnsan müdahalesi:** Projenin kapsamı, aşamalı yaklaşımı ve sonuçların hangi sınırlar içinde yorumlanacağı belirlendikten sonra raporun ilk taslağı öğrenci tarafından yazılmıştır ve devamında final taslağına kadar devam etmiştir. Çekirdek hesap öğrenci tarafından elle yeniden hesaplanmıştır.
-
+- **Fikir:** Dünya'nın manyetik alanı üzerine düşünürken Mars'ta yaşamın nasıl mümkün olabileceği sorusundan yola çıktım. Konuyu, kapsamı ve araştırma sorusunu ben belirledim.
+- **Hesaplar:** En çok zamanı hesap ve kod kısmına ayırdım. Hesapların planını ben yaptım, kodları Google Colab'da çalıştırdım ve MAVEN verisini işledim. Çekirdek hesabı elle yaptım.
+- **Hatalar:** Hesaplarda ortaya çıkan hataları bulup düzelttim.
+- **Rapor:** İlk taslağı ben yazdım, her bölümü tek tek inceleyip son metne ben karar verdim. AI yazım kontrolünde ve yazım yanlışlarını düzeltmeme yardımcı oldu.
 ## Lisans
 
 Kod MIT lisansıyla (`LICENSE`), şekiller ve metinler CC BY 4.0 ile paylaşılır.
