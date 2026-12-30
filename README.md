@@ -58,12 +58,13 @@ Tam künyeler proje raporunun Kaynaklar bölümündedir.
 
 ## Öğrencinin yaptıkları
 
-**Kullanılan araç:** Claude (Anthropic), Ekim–Aralık 2026.
-
 - **Fikir:** Dünya'nın manyetik alanı üzerine düşünürken Mars'ta yaşamın nasıl mümkün olabileceği sorusundan yola çıktım. Konuyu, kapsamı ve araştırma sorusunu ben belirledim.
 - **Hesaplar:** En çok zamanı hesap ve kod kısmına ayırdım. Hesapların planını ben yaptım, kodları Google Colab'da çalıştırdım ve MAVEN verisini işledim. Çekirdek hesabı elle yaptım.
 - **Hatalar:** Hesaplarda ortaya çıkan hataları bulup düzelttim.
 - **Rapor:** İlk taslağı ben yazdım, her bölümü tek tek inceleyip son metne ben karar verdim. AI yazım kontrolünde ve yazım yanlışlarını düzeltmeme yardımcı oldu.
+
+**Kullanılan araç:** Claude (Anthropic), Ekim–Aralık 2026.
+
 ## Lisans
 
 Kod MIT lisansıyla (`LICENSE`), şekiller ve metinler CC BY 4.0 ile paylaşılır.
