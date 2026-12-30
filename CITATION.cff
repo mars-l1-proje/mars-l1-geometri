@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Bu yazılımı kullanırsanız lütfen aşağıdaki biçimde kaynak gösterin."
+title: "Mars L1 manyetik kalkan fikrinin geometrik kapsama sınırları: hesap not defteri ve testler"
+version: "1.1"
+date-released: "2026-12-30"
+license: MIT
+authors:
+  - name: "Mars L1 projesi ekibi"
+keywords: [Mars, L1, "artificial magnetosphere", aberration, MAVEN, "solar wind"]
