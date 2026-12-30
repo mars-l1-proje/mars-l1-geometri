@@ -1,0 +1,43 @@
+2014   2873280 bayt  SHA-256: 8078580877128e53
+2015   2873280 bayt  SHA-256: aaa291634e011715
+2016   2881152 bayt  SHA-256: 9a2be4f3e975ff30
+2017   2873280 bayt  SHA-256: b53494bc4fa719da
+2018   2873280 bayt  SHA-256: 2f4b43cc5106d856
+2019   2873280 bayt  SHA-256: 8f4e57f313687b4f
+2020   2881152 bayt  SHA-256: 11c2de98f1fd1ebe
+2021   2873280 bayt  SHA-256: c7a68a97abddd684
+2022   2873280 bayt  SHA-256: 413ac4895d24cab0
+2023   2873280 bayt  SHA-256: df74e09c22b12684
+2024   2881152 bayt  SHA-256: 41f3b5891ce3f122
+2025   2873280 bayt  SHA-256: 0c1cbad73ad81288
+
+Geçerli saatlik ölçüm: 104426
+Plazma kaynak kodları (52 Wind tanımlayıcı, 51 Wind KP, 71 ACE): {51: 1394, 52: 101744, 71: 1288}
+Wind (52, Faraday kabı) – ANA: ortalama Vy = +0.28 km/s
+ACE (71, elektrostatik analizör) – ANA: ortalama Vy = +10.31 km/s
+
+=== Wind (52, Faraday kabı) – ANA  (N = 101744 saat) ===
+A) Eğim: +6.52 km/s / 100 km/s [%95 GA +5.88, +7.21]   (MAVEN +6.09)
+   D(300–350): -5.84 [-6.62, -5.19]   D(≥550): +12.64 [+11.38, +14.07] km/s   (MAVEN -5.46 / +10.62)
+   A sınıfı (nokta tahmini ve ön kayıt eşikleri): P
+B) soğuk: -1.08° [%95 GA -1.17, -1.00]   (MAVEN -1.15°)
+B) orta : -0.42° [%95 GA -0.49, -0.35]   (MAVEN -0.44°)
+B) sıcak: +1.11° [%95 GA +1.03, +1.19]   (MAVEN +0.92°)
+   sıcak − soğuk = +2.19° [%95 GA +2.06, +2.34]   (MAVEN +2,07°);  sıralama soğuk<orta<sıcak: evet
+   B sınıfı (nokta tahmini ve ön kayıt eşikleri): P
+
+=== ACE (71, elektrostatik analizör) – ANA  (N = 1288 saat) ===
+   Yetersiz veri: karar verilmez (ön kayıt madde 5).
+
+=== Wind KP (51) – yalnız bilgi  (N = 1394 saat) ===
+   Yetersiz veri: karar verilmez (ön kayıt madde 5).
+
+Yön dağılımının standart sapması: saatlik 2.61°, 4 saatlik ortalamalarda 2.37°; bastırılan dalgalanma 1.10°
+
+ÖZET (A sınıfı / B sınıfı):
+  Wind (52, Faraday kabı) – ANA            P        / P
+  ACE (71, elektrostatik analizör) – ANA   yetersiz / yetersiz
+  Wind KP (51) – yalnız bilgi              yetersiz / yetersiz
+Ön kayıt madde 6 yorumu (B testi, Wind 52 ve ACE 71): P+I / karışık: olası açıklamalar birlikte ve kesin ifade kullanılmadan raporlanır.
+Ölçülen yön sonuçları her durumda keşifsel (K) düzeyde kalır.
+Çalıştırma zamanı: 2026-12-30 07:50 UTC
